@@ -1,0 +1,9 @@
+path: "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041A\u041D\\6 \u043A\u0443\u0440\
+  \u0441\\MasterDegreeWork\\ModelLearning\\data\\Floor500"
+train: train/images
+val: valid/images
+test: test/images
+names:
+  0: door
+  1: window
+  2: zone

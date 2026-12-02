@@ -1,0 +1,71 @@
+{
+  "run_name": "ft_two_stage_stage1",
+  "status": "success",
+  "model_source": "yolov8n.pt",
+  "pretrained": true,
+  "data_yaml": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\configs\\architecture_subset.yaml",
+  "epochs_requested": 1,
+  "epochs_ran": 1,
+  "batch_requested": 8,
+  "batch": 8,
+  "batches_tried": [
+    8
+  ],
+  "imgsz": 640,
+  "freeze": 10,
+  "lr0": 0.01,
+  "patience": 1,
+  "minutes": 0.23,
+  "best_pt": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\runs\\ft_two_stage_stage1\\weights\\best.pt",
+  "notes": [
+    "Validation uses the same batch as training. Ultralytics would otherwise double it, which exceeded 4 GB."
+  ],
+  "split": "val",
+  "map50": 0.029741193908393394,
+  "map50_95": 0.005329213987206314,
+  "precision": 0.002541398641142887,
+  "recall": 0.25,
+  "macro_map50_95": 0.005329213987206315,
+  "per_class": [
+    {
+      "id": 1,
+      "name": "window",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ap50": 0.0,
+      "ap50_95": 0.0
+    },
+    {
+      "id": 2,
+      "name": "stair",
+      "precision": 0.005050505050505051,
+      "recall": 0.5,
+      "ap50": 0.010993761140819963,
+      "ap50_95": 0.0010993761140819962
+    },
+    {
+      "id": 7,
+      "name": "sink",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ap50": 0.0,
+      "ap50_95": 0.0
+    },
+    {
+      "id": 10,
+      "name": "elevator",
+      "precision": 0.005115089514066497,
+      "recall": 0.5,
+      "ap50": 0.10797101449275362,
+      "ap50_95": 0.020217479834743264
+    }
+  ],
+  "params": 3007988,
+  "speed": {
+    "preprocess": 0.42923749970213976,
+    "inference": 8.13773750087421,
+    "loss": 0.0006437476258724928,
+    "postprocess": 2.7780875007010764
+  },
+  "inference_ms": 17.21658749920607
+}

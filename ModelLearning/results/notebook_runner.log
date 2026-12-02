@@ -1,0 +1,11 @@
+2026-11-22T17:08:20 START notebooks/02_model_comparison.ipynb
+2026-11-22T17:24:38 START notebooks/02_model_comparison.ipynb
+2026-11-22T17:26:37 END notebooks/02_model_comparison.ipynb code=0
+2026-11-22T17:26:37 START notebooks/03_finetune_and_balance.ipynb
+2026-11-22T17:28:51 END notebooks/03_finetune_and_balance.ipynb code=0
+2026-11-22T17:28:51 START notebooks/04_train_final_models.ipynb
+2026-11-22T17:31:08 END notebooks/04_train_final_models.ipynb code=1
+2026-11-22T17:33:45 START notebooks/04_train_final_models.ipynb
+2026-11-22T17:35:09 END notebooks/04_train_final_models.ipynb code=0
+2026-11-22T17:35:09 START notebooks/05_personalized_corrections.ipynb
+2026-11-22T17:35:31 END notebooks/05_personalized_corrections.ipynb code=0

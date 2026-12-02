@@ -1,0 +1,156 @@
+[
+  {
+    "run_name": "final_architecture",
+    "status": "success",
+    "model_source": "yolov8n.pt",
+    "pretrained": true,
+    "data_yaml": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\configs\\architecture.yaml",
+    "epochs_requested": 2,
+    "epochs_ran": 2,
+    "batch_requested": 8,
+    "batch": 8,
+    "batches_tried": [
+      8
+    ],
+    "imgsz": 640,
+    "freeze": "two_stage",
+    "lr0": 0.01,
+    "patience": 2,
+    "minutes": 0.44,
+    "best_pt": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\runs\\final_architecture_stage2\\weights\\best.pt",
+    "notes": [
+      "Validation uses the same batch as training. Ultralytics would otherwise double it, which exceeded 4 GB.",
+      "Validation uses the same batch as training. Ultralytics would otherwise double it, which exceeded 4 GB."
+    ],
+    "split": "val",
+    "map50": 0.0329926432238666,
+    "map50_95": 0.009480192080796604,
+    "precision": 0.005238834899531846,
+    "recall": 0.265625,
+    "macro_map50_95": 0.009480192080796604,
+    "per_class": [
+      {
+        "id": 1,
+        "name": "window",
+        "precision": 0.005376344086021506,
+        "recall": 0.0625,
+        "ap50": 0.0028958882235528946,
+        "ap50_95": 0.0014479441117764473
+      },
+      {
+        "id": 2,
+        "name": "stair",
+        "precision": 0.005917159763313609,
+        "recall": 0.5,
+        "ap50": 0.011610916555971502,
+        "ap50_95": 0.0038955295254196358
+      },
+      {
+        "id": 7,
+        "name": "sink",
+        "precision": 0.0,
+        "recall": 0.0,
+        "ap50": 0.0,
+        "ap50_95": 0.0
+      },
+      {
+        "id": 10,
+        "name": "elevator",
+        "precision": 0.00966183574879227,
+        "recall": 0.5,
+        "ap50": 0.11746376811594202,
+        "ap50_95": 0.032577294685990334
+      }
+    ],
+    "params": 3007988,
+    "speed": {
+      "preprocess": 0.4598062496370403,
+      "inference": 8.142156248140964,
+      "loss": 0.0006437494448618963,
+      "postprocess": 3.2605249998596264
+    },
+    "inference_ms": 20.800975000383914,
+    "stage1": "final_architecture_stage1",
+    "stage2": "final_architecture_stage2",
+    "test": {
+      "split": "test",
+      "map50": 0.012184737426950263,
+      "map50_95": 0.0033971835696103327,
+      "precision": 0.006314138894036871,
+      "recall": 0.25442176870748295,
+      "macro_map50_95": 0.0033971835696103322,
+      "per_class": [
+        {
+          "id": 0,
+          "name": "single door",
+          "precision": 0.0056925996204933585,
+          "recall": 0.3333333333333333,
+          "ap50": 0.02565718143336739,
+          "ap50_95": 0.0056208414829951835
+        },
+        {
+          "id": 1,
+          "name": "window",
+          "precision": 0.017241379310344827,
+          "recall": 0.21428571428571427,
+          "ap50": 0.01668389197009887,
+          "ap50_95": 0.004852782739048081
+        },
+        {
+          "id": 2,
+          "name": "stair",
+          "precision": 0.009900990099009901,
+          "recall": 0.3333333333333333,
+          "ap50": 0.021607839190512457,
+          "ap50_95": 0.004845964639321075
+        },
+        {
+          "id": 5,
+          "name": "table",
+          "precision": 0.0,
+          "recall": 0.0,
+          "ap50": 0.0,
+          "ap50_95": 0.0
+        },
+        {
+          "id": 7,
+          "name": "sink",
+          "precision": 0.0,
+          "recall": 0.0,
+          "ap50": 0.0,
+          "ap50_95": 0.0
+        },
+        {
+          "id": 9,
+          "name": "toilet",
+          "precision": 0.005714285714285714,
+          "recall": 0.4,
+          "ap50": 0.013028571428571424,
+          "ap50_95": 0.004302857142857141
+        },
+        {
+          "id": 10,
+          "name": "elevator",
+          "precision": 0.005649717514124294,
+          "recall": 0.5,
+          "ap50": 0.008315677966101696,
+          "ap50_95": 0.004157838983050848
+        }
+      ],
+      "params": 3007988,
+      "speed": {
+        "preprocess": 0.5747249997511972,
+        "inference": 6.6552624994073994,
+        "loss": 0.0007375001587206498,
+        "postprocess": 3.214406249753665
+      }
+    },
+    "balance_mode": "none",
+    "architecture_choice": "cmp_yolov8n_coco",
+    "finetune_choice": "ft_two_stage",
+    "export": {
+      "pt": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\models\\architecture_best.pt",
+      "onnx": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\models\\architecture_best.onnx"
+    }
+  }
+]

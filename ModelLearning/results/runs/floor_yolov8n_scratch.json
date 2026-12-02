@@ -1,0 +1,63 @@
+{
+  "run_name": "floor_yolov8n_scratch",
+  "status": "success",
+  "model_source": "yolov8n.yaml",
+  "pretrained": false,
+  "data_yaml": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\configs\\floor500.yaml",
+  "epochs_requested": 1,
+  "epochs_ran": 1,
+  "batch_requested": 8,
+  "batch": 8,
+  "batches_tried": [
+    8
+  ],
+  "imgsz": 640,
+  "freeze": 0,
+  "lr0": 0.01,
+  "patience": 1,
+  "minutes": 0.21,
+  "best_pt": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\runs\\floor_yolov8n_scratch\\weights\\best.pt",
+  "notes": [
+    "Validation uses the same batch as training. Ultralytics would otherwise double it, which exceeded 4 GB."
+  ],
+  "split": "val",
+  "map50": 0.0006106347347180641,
+  "map50_95": 6.106347347180642e-05,
+  "precision": 0.0011584164688207984,
+  "recall": 0.01314484126984127,
+  "macro_map50_95": 6.106347347180642e-05,
+  "per_class": [
+    {
+      "id": 0,
+      "name": "door",
+      "precision": 0.0016863406408094434,
+      "recall": 0.015625,
+      "ap50": 0.0008676140336445523,
+      "ap50_95": 8.676140336445523e-05
+    },
+    {
+      "id": 1,
+      "name": "window",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ap50": 0.0,
+      "ap50_95": 0.0
+    },
+    {
+      "id": 2,
+      "name": "zone",
+      "precision": 0.0017889087656529517,
+      "recall": 0.023809523809523808,
+      "ap50": 0.0009642901705096403,
+      "ap50_95": 9.642901705096403e-05
+    }
+  ],
+  "params": 3006233,
+  "speed": {
+    "preprocess": 0.37592500302707776,
+    "inference": 10.63391250136192,
+    "loss": 0.000812498910818249,
+    "postprocess": 3.47272499857354
+  },
+  "inference_ms": 39.31627500060131
+}

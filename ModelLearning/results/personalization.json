@@ -1,0 +1,12 @@
+{
+  "weights": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\runs\\final_architecture_stage2\\weights\\best.pt",
+  "pool": 0,
+  "curve_available": 0,
+  "tune": 0,
+  "base_val_map50": 0.0329926432238666,
+  "base_val_map50_95": 0.009480192080796604,
+  "base_val_macro": 0.009480192080796604,
+  "runs": [],
+  "protocol": "Corrections are high-confidence wrong classes on the test plans. Each fine-tune label contains only the corrected box. Replay adds five original training images per corrected image. The backbone stays frozen for 1 epoch at lr 1e-4. Prototype features are the pooled SPPF embedding of the corrected crop. The cosine threshold is chosen on a held-out tune set. Validation mAP is the untouched Architecture validation split.",
+  "base_fix_rate_on_curve": NaN
+}

@@ -1,0 +1,433 @@
+{
+  "rule": "A class is trainable when Architecture contains at least 30 boxes.",
+  "original_names": [
+    "single door",
+    "double door",
+    "sliding door",
+    "window",
+    "bay window",
+    "blind window",
+    "opening symbol",
+    "stair",
+    "gas stove",
+    "refrigerator",
+    "washing machine",
+    "sofa",
+    "bed",
+    "chair",
+    "table",
+    "bedside cupboard",
+    "TV cabinet",
+    "half-height cabinet",
+    "high cabinet",
+    "wardrobe",
+    "sink",
+    "bath",
+    "bath tub",
+    "squat toilet",
+    "urinal",
+    "toilet",
+    "elevator",
+    "escalator"
+  ],
+  "box_counts": {
+    "single door": 5736,
+    "double door": 0,
+    "sliding door": 0,
+    "window": 8333,
+    "bay window": 4,
+    "blind window": 0,
+    "opening symbol": 0,
+    "stair": 7096,
+    "gas stove": 0,
+    "refrigerator": 83,
+    "washing machine": 0,
+    "sofa": 0,
+    "bed": 24,
+    "chair": 73,
+    "table": 2994,
+    "bedside cupboard": 0,
+    "TV cabinet": 0,
+    "half-height cabinet": 123,
+    "high cabinet": 8,
+    "wardrobe": 0,
+    "sink": 2355,
+    "bath": 34,
+    "bath tub": 0,
+    "squat toilet": 2,
+    "urinal": 0,
+    "toilet": 1276,
+    "elevator": 649,
+    "escalator": 116
+  },
+  "images_per_class": {
+    "single door": 4449,
+    "double door": 0,
+    "sliding door": 0,
+    "window": 7780,
+    "bay window": 4,
+    "blind window": 0,
+    "opening symbol": 0,
+    "stair": 6159,
+    "gas stove": 0,
+    "refrigerator": 66,
+    "washing machine": 0,
+    "sofa": 0,
+    "bed": 21,
+    "chair": 69,
+    "table": 1923,
+    "bedside cupboard": 0,
+    "TV cabinet": 0,
+    "half-height cabinet": 123,
+    "high cabinet": 8,
+    "wardrobe": 0,
+    "sink": 2273,
+    "bath": 34,
+    "bath tub": 0,
+    "squat toilet": 2,
+    "urinal": 0,
+    "toilet": 1163,
+    "elevator": 596,
+    "escalator": 113
+  },
+  "median_box_area": {
+    "single door": 0.06034966,
+    "double door": null,
+    "sliding door": null,
+    "window": 0.239547577981,
+    "bay window": 0.29205,
+    "blind window": null,
+    "opening symbol": null,
+    "stair": 0.11346815257050001,
+    "gas stove": null,
+    "refrigerator": 0.0006352500000000001,
+    "washing machine": null,
+    "sofa": null,
+    "bed": 0.32935121624999997,
+    "chair": 0.4555436574,
+    "table": 0.1438879772585,
+    "bedside cupboard": null,
+    "TV cabinet": null,
+    "half-height cabinet": 0.00394899408,
+    "high cabinet": 0.052323,
+    "wardrobe": null,
+    "sink": 0.007701708,
+    "bath": 0.0591024,
+    "bath tub": null,
+    "squat toilet": 0.000638576176,
+    "urinal": null,
+    "toilet": 0.11957803,
+    "elevator": 0.052605151499999996,
+    "escalator": 0.193359128084
+  },
+  "trainable": [
+    {
+      "original_id": 0,
+      "name": "single door",
+      "boxes": 5736,
+      "id": 0
+    },
+    {
+      "original_id": 3,
+      "name": "window",
+      "boxes": 8333,
+      "id": 1
+    },
+    {
+      "original_id": 7,
+      "name": "stair",
+      "boxes": 7096,
+      "id": 2
+    },
+    {
+      "original_id": 9,
+      "name": "refrigerator",
+      "boxes": 83,
+      "id": 3
+    },
+    {
+      "original_id": 13,
+      "name": "chair",
+      "boxes": 73,
+      "id": 4
+    },
+    {
+      "original_id": 14,
+      "name": "table",
+      "boxes": 2994,
+      "id": 5
+    },
+    {
+      "original_id": 17,
+      "name": "half-height cabinet",
+      "boxes": 123,
+      "id": 6
+    },
+    {
+      "original_id": 20,
+      "name": "sink",
+      "boxes": 2355,
+      "id": 7
+    },
+    {
+      "original_id": 21,
+      "name": "bath",
+      "boxes": 34,
+      "id": 8
+    },
+    {
+      "original_id": 25,
+      "name": "toilet",
+      "boxes": 1276,
+      "id": 9
+    },
+    {
+      "original_id": 26,
+      "name": "elevator",
+      "boxes": 649,
+      "id": 10
+    },
+    {
+      "original_id": 27,
+      "name": "escalator",
+      "boxes": 116,
+      "id": 11
+    }
+  ],
+  "excluded_rare": [
+    {
+      "original_id": 4,
+      "name": "bay window",
+      "boxes": 4
+    },
+    {
+      "original_id": 12,
+      "name": "bed",
+      "boxes": 24
+    },
+    {
+      "original_id": 18,
+      "name": "high cabinet",
+      "boxes": 8
+    },
+    {
+      "original_id": 23,
+      "name": "squat toilet",
+      "boxes": 2
+    }
+  ],
+  "excluded_empty": [
+    {
+      "original_id": 1,
+      "name": "double door",
+      "boxes": 0
+    },
+    {
+      "original_id": 2,
+      "name": "sliding door",
+      "boxes": 0
+    },
+    {
+      "original_id": 5,
+      "name": "blind window",
+      "boxes": 0
+    },
+    {
+      "original_id": 6,
+      "name": "opening symbol",
+      "boxes": 0
+    },
+    {
+      "original_id": 8,
+      "name": "gas stove",
+      "boxes": 0
+    },
+    {
+      "original_id": 10,
+      "name": "washing machine",
+      "boxes": 0
+    },
+    {
+      "original_id": 11,
+      "name": "sofa",
+      "boxes": 0
+    },
+    {
+      "original_id": 15,
+      "name": "bedside cupboard",
+      "boxes": 0
+    },
+    {
+      "original_id": 16,
+      "name": "TV cabinet",
+      "boxes": 0
+    },
+    {
+      "original_id": 19,
+      "name": "wardrobe",
+      "boxes": 0
+    },
+    {
+      "original_id": 22,
+      "name": "bath tub",
+      "boxes": 0
+    },
+    {
+      "original_id": 24,
+      "name": "urinal",
+      "boxes": 0
+    }
+  ],
+  "rare_oversample_names": [
+    "refrigerator",
+    "chair",
+    "half-height cabinet",
+    "bath",
+    "escalator"
+  ],
+  "n_images": 15285,
+  "n_plans": 1298,
+  "empty_images": 3933,
+  "tiles_per_plan": {
+    "min": 1,
+    "median": 8.0,
+    "max": 173
+  },
+  "splits": {
+    "seed": 42,
+    "train_plans": 1038,
+    "val_plans": 130,
+    "test_plans": 130,
+    "subset_plans": 250,
+    "train_images": 12328,
+    "val_images": 1554,
+    "test_images": 1403,
+    "subset_images": 2966,
+    "notes": [
+      "Moved plan 0391 into val for class 4 (14 boxes), swapping out 1034.",
+      "Moved plan 0800 into val for class 8 (7 boxes), swapping out 1046.",
+      "Moved plan 0132 into test for class 8 (7 boxes), swapping out 0774."
+    ],
+    "box_counts": {
+      "train": {
+        "single door": 4676,
+        "window": 6692,
+        "stair": 5575,
+        "refrigerator": 65,
+        "chair": 50,
+        "table": 2292,
+        "half-height cabinet": 96,
+        "sink": 1846,
+        "bath": 17,
+        "toilet": 1043,
+        "elevator": 550,
+        "escalator": 84
+      },
+      "val": {
+        "single door": 561,
+        "window": 867,
+        "stair": 774,
+        "refrigerator": 10,
+        "chair": 18,
+        "table": 405,
+        "half-height cabinet": 11,
+        "sink": 277,
+        "bath": 8,
+        "toilet": 122,
+        "elevator": 74,
+        "escalator": 6
+      },
+      "test": {
+        "single door": 499,
+        "window": 774,
+        "stair": 747,
+        "refrigerator": 8,
+        "chair": 5,
+        "table": 297,
+        "half-height cabinet": 16,
+        "sink": 232,
+        "bath": 9,
+        "toilet": 111,
+        "elevator": 25,
+        "escalator": 26
+      },
+      "subset250": {
+        "single door": 1058,
+        "window": 1653,
+        "stair": 1327,
+        "refrigerator": 37,
+        "chair": 21,
+        "table": 628,
+        "half-height cabinet": 15,
+        "sink": 502,
+        "bath": 1,
+        "toilet": 315,
+        "elevator": 151,
+        "escalator": 24
+      }
+    }
+  },
+  "label_rewrite": {
+    "labels_written": 15285,
+    "empty_after_remap": 3954
+  },
+  "floor500": {
+    "train": {
+      "images": 837,
+      "empty": 0,
+      "sources": 279,
+      "boxes": {
+        "door": 6354,
+        "window": 4853,
+        "zone": 6544
+      }
+    },
+    "val": {
+      "images": 80,
+      "empty": 0,
+      "sources": 80,
+      "boxes": {
+        "door": 573,
+        "window": 433,
+        "zone": 567
+      }
+    },
+    "test": {
+      "images": 43,
+      "empty": 0,
+      "sources": 43,
+      "boxes": {
+        "door": 355,
+        "window": 281,
+        "zone": 384
+      }
+    },
+    "source_overlap": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    }
+  },
+  "floor500_yaml": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\configs\\floor500.yaml",
+  "figures": {
+    "class_histogram": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\results\\figures\\class_histogram.png",
+    "tiles_per_plan": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\results\\figures\\tiles_per_plan.png",
+    "trainable_examples": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\results\\figures\\trainable_examples.png",
+    "original_bed": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\results\\figures\\original_bed_samples.png",
+    "original_chair": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\results\\figures\\original_chair_samples.png"
+  },
+  "balance_lists": {
+    "oversample": {
+      "yaml": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\configs\\architecture_subset_oversample.yaml",
+      "images": 3596,
+      "info": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\results\\balance_subset_oversample.json"
+    },
+    "oversample_cap": {
+      "yaml": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\configs\\architecture_subset_oversample_cap.yaml",
+      "images": 3092,
+      "info": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\results\\balance_subset_oversample_cap.json"
+    }
+  },
+  "modelnet40_present": true,
+  "modelnet40_note": "OFF meshes at data/ModelNet40 are the later website catalog. They are not used to train these detectors."
+}

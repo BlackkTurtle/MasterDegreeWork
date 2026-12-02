@@ -1,0 +1,91 @@
+2026-11-22T16:09:36 Training cmp_yolov8n_scratch model=yolov8n.yaml epochs=20 batch=8 freeze=0 lr0=0.01
+2026-11-22T16:12:02 Training cmp_yolov8n_scratch model=yolov8n.yaml epochs=20 batch=8 freeze=0 lr0=0.01
+2026-11-22T16:13:49 Batch 8 ran out of memory.
+2026-11-22T16:13:49 Training cmp_yolov8n_scratch model=yolov8n.yaml epochs=20 batch=4 freeze=0 lr0=0.01
+2026-11-22T16:13:50 Batch 4 ran out of memory.
+2026-11-22T16:13:50 Training cmp_yolov8n_scratch model=yolov8n.yaml epochs=20 batch=2 freeze=0 lr0=0.01
+2026-11-22T16:13:51 Batch 2 ran out of memory.
+2026-11-22T16:13:51 Training cmp_yolov8n_scratch model=yolov8n.yaml epochs=20 batch=1 freeze=0 lr0=0.01
+2026-11-22T16:13:52 Batch 1 ran out of memory.
+2026-11-22T16:13:52 Training cmp_yolov8n_coco model=yolov8n.pt epochs=20 batch=8 freeze=0 lr0=0.01
+2026-11-22T16:13:53 Batch 8 ran out of memory.
+2026-11-22T16:13:53 Training cmp_yolov8n_coco model=yolov8n.pt epochs=20 batch=4 freeze=0 lr0=0.01
+2026-11-22T16:13:54 Batch 4 ran out of memory.
+2026-11-22T16:13:54 Training cmp_yolov8n_coco model=yolov8n.pt epochs=20 batch=2 freeze=0 lr0=0.01
+2026-11-22T16:13:55 Batch 2 ran out of memory.
+2026-11-22T16:13:55 Training cmp_yolov8n_coco model=yolov8n.pt epochs=20 batch=1 freeze=0 lr0=0.01
+2026-11-22T16:13:56 Batch 1 ran out of memory.
+2026-11-22T16:13:56 Training cmp_yolo11n_coco model=yolo11n.pt epochs=20 batch=8 freeze=0 lr0=0.01
+2026-11-22T16:13:57 Batch 8 ran out of memory.
+2026-11-22T16:13:57 Training cmp_yolo11n_coco model=yolo11n.pt epochs=20 batch=4 freeze=0 lr0=0.01
+2026-11-22T16:13:58 Batch 4 ran out of memory.
+2026-11-22T16:13:58 Training cmp_yolo11n_coco model=yolo11n.pt epochs=20 batch=2 freeze=0 lr0=0.01
+2026-11-22T16:13:59 Batch 2 ran out of memory.
+2026-11-22T16:13:59 Training cmp_yolo11n_coco model=yolo11n.pt epochs=20 batch=1 freeze=0 lr0=0.01
+2026-11-22T16:14:00 Batch 1 ran out of memory.
+2026-11-22T16:14:00 Training cmp_yolov8s_coco model=yolov8s.pt epochs=20 batch=4 freeze=0 lr0=0.01
+2026-11-22T16:14:03 Batch 4 ran out of memory.
+2026-11-22T16:14:03 Training cmp_yolov8s_coco model=yolov8s.pt epochs=20 batch=2 freeze=0 lr0=0.01
+2026-11-22T16:14:04 Batch 2 ran out of memory.
+2026-11-22T16:14:04 Training cmp_yolov8s_coco model=yolov8s.pt epochs=20 batch=1 freeze=0 lr0=0.01
+2026-11-22T16:14:05 Batch 1 ran out of memory.
+2026-11-22T16:14:05 Training cmp_rtdetr_l_smoke model=rtdetr-l.pt epochs=3 batch=2 freeze=0 lr0=0.01
+2026-11-22T16:14:12 Batch 2 ran out of memory.
+2026-11-22T16:14:12 Training cmp_rtdetr_l_smoke model=rtdetr-l.pt epochs=3 batch=1 freeze=0 lr0=0.01
+2026-11-22T16:14:14 Batch 1 ran out of memory.
+2026-11-22T16:17:37 Training cmp_yolov8n_scratch model=yolov8n.yaml epochs=20 batch=8 freeze=0 lr0=0.01
+2026-11-22T16:21:27 Training cmp_yolov8n_scratch model=yolov8n.yaml epochs=20 batch=8 freeze=0 lr0=0.01
+2026-11-22T16:49:27 Finished cmp_yolov8n_scratch: mAP50=0.0431 mAP50-95=0.0205 macro=0.0205 in 27.07 min
+2026-11-22T16:49:27 Training cmp_yolov8n_coco model=yolov8n.pt epochs=20 batch=8 freeze=0 lr0=0.01
+2026-11-22T17:08:31 Reusing finished run cmp_yolov8n_scratch
+2026-11-22T17:08:31 Training cmp_yolov8n_coco model=yolov8n.pt epochs=20 batch=8 freeze=0 lr0=0.01
+2026-11-22T17:24:47 Training cmp_yolov8n_scratch model=yolov8n.yaml epochs=1 batch=8 freeze=0 lr0=0.01
+2026-11-22T17:25:17 Finished cmp_yolov8n_scratch: mAP50=0.0000 mAP50-95=0.0000 macro=0.0000 in 0.23 min
+2026-11-22T17:25:17 Training cmp_yolov8n_coco model=yolov8n.pt epochs=1 batch=8 freeze=0 lr0=0.01
+2026-11-22T17:25:32 Finished cmp_yolov8n_coco: mAP50=0.0270 mAP50-95=0.0076 macro=0.0076 in 0.22 min
+2026-11-22T17:25:32 Training cmp_yolo11n_coco model=yolo11n.pt epochs=1 batch=8 freeze=0 lr0=0.01
+2026-11-22T17:25:48 Finished cmp_yolo11n_coco: mAP50=0.0233 mAP50-95=0.0053 macro=0.0053 in 0.22 min
+2026-11-22T17:25:48 Training cmp_yolov8s_coco model=yolov8s.pt epochs=1 batch=4 freeze=0 lr0=0.01
+2026-11-22T17:26:05 Finished cmp_yolov8s_coco: mAP50=0.0000 mAP50-95=0.0000 macro=0.0000 in 0.23 min
+2026-11-22T17:26:05 Training cmp_rtdetr_l_smoke model=rtdetr-l.pt epochs=1 batch=1 freeze=0 lr0=0.01
+2026-11-22T17:26:36 Finished cmp_rtdetr_l_smoke: mAP50=0.1406 mAP50-95=0.0754 macro=0.0754 in 0.45 min
+2026-11-22T17:26:44 Training ft_frozen_backbone model=yolov8n.pt epochs=1 batch=8 freeze=10 lr0=0.01
+2026-11-22T17:27:10 Finished ft_frozen_backbone: mAP50=0.0297 mAP50-95=0.0053 macro=0.0053 in 0.22 min
+2026-11-22T17:27:10 Training ft_two_stage_stage1 model=yolov8n.pt epochs=1 batch=8 freeze=10 lr0=0.01
+2026-11-22T17:27:24 Finished ft_two_stage_stage1: mAP50=0.0297 mAP50-95=0.0053 macro=0.0053 in 0.23 min
+2026-11-22T17:27:24 Training ft_two_stage_stage2 model=C:\Users\user\Desktop\ІФТКН\6 курс\MasterDegreeWork\ModelLearning\runs\ft_two_stage_stage1\weights\best.pt epochs=1 batch=8 freeze=0 lr0=0.01
+2026-11-22T17:27:39 Finished ft_two_stage_stage2: mAP50=0.0330 mAP50-95=0.0095 macro=0.0095 in 0.23 min
+2026-11-22T17:27:39 Training ft_low_lr model=yolov8n.pt epochs=1 batch=8 freeze=0 lr0=0.0001
+2026-11-22T17:27:53 Finished ft_low_lr: mAP50=0.0270 mAP50-95=0.0076 macro=0.0076 in 0.22 min
+2026-11-22T17:27:53 Training bal_oversample_stage1 model=yolov8n.pt epochs=1 batch=8 freeze=10 lr0=0.01
+2026-11-22T17:28:07 Finished bal_oversample_stage1: mAP50=0.0323 mAP50-95=0.0079 macro=0.0079 in 0.22 min
+2026-11-22T17:28:07 Training bal_oversample_stage2 model=C:\Users\user\Desktop\ІФТКН\6 курс\MasterDegreeWork\ModelLearning\runs\bal_oversample_stage1\weights\best.pt epochs=1 batch=8 freeze=0 lr0=0.01
+2026-11-22T17:28:21 Finished bal_oversample_stage2: mAP50=0.0251 mAP50-95=0.0071 macro=0.0071 in 0.22 min
+2026-11-22T17:28:21 Training bal_oversample_cap_stage1 model=yolov8n.pt epochs=1 batch=8 freeze=10 lr0=0.01
+2026-11-22T17:28:35 Finished bal_oversample_cap_stage1: mAP50=0.0323 mAP50-95=0.0079 macro=0.0079 in 0.22 min
+2026-11-22T17:28:35 Training bal_oversample_cap_stage2 model=C:\Users\user\Desktop\ІФТКН\6 курс\MasterDegreeWork\ModelLearning\runs\bal_oversample_cap_stage1\weights\best.pt epochs=1 batch=8 freeze=0 lr0=0.01
+2026-11-22T17:28:50 Finished bal_oversample_cap_stage2: mAP50=0.0251 mAP50-95=0.0071 macro=0.0071 in 0.23 min
+2026-11-22T17:28:58 Training final_architecture_stage1 model=yolov8n.pt epochs=1 batch=8 freeze=10 lr0=0.01
+2026-11-22T17:29:23 Finished final_architecture_stage1: mAP50=0.0297 mAP50-95=0.0053 macro=0.0053 in 0.21 min
+2026-11-22T17:29:23 Training final_architecture_stage2 model=C:\Users\user\Desktop\ІФТКН\6 курс\MasterDegreeWork\ModelLearning\runs\final_architecture_stage1\weights\best.pt epochs=1 batch=8 freeze=0 lr0=0.01
+2026-11-22T17:29:39 Finished final_architecture_stage2: mAP50=0.0330 mAP50-95=0.0095 macro=0.0095 in 0.23 min
+2026-11-22T17:33:51 Reusing finished run final_architecture
+2026-11-22T17:34:12 ONNX export failed for architecture_best: ImportError: DLL load failed while importing onnx_cpp2py_export: A dynamic link library (DLL) initialization routine failed.
+2026-11-22T17:34:12 Training floor_yolov8n_scratch model=yolov8n.yaml epochs=1 batch=8 freeze=0 lr0=0.01
+2026-11-22T17:34:26 Finished floor_yolov8n_scratch: mAP50=0.0006 mAP50-95=0.0001 macro=0.0001 in 0.21 min
+2026-11-22T17:34:26 Training floor_yolov8n_coco model=yolov8n.pt epochs=1 batch=8 freeze=0 lr0=0.01
+2026-11-22T17:34:41 Finished floor_yolov8n_coco: mAP50=0.0441 mAP50-95=0.0158 macro=0.0158 in 0.21 min
+2026-11-22T17:34:41 Training floor_yolo11n_coco model=yolo11n.pt epochs=1 batch=8 freeze=0 lr0=0.01
+2026-11-22T17:34:57 Finished floor_yolo11n_coco: mAP50=0.0180 mAP50-95=0.0079 macro=0.0079 in 0.22 min
+2026-11-22T17:35:06 ONNX export failed for floor500_best: ImportError: DLL load failed while importing onnx_cpp2py_export: A dynamic link library (DLL) initialization routine failed.
+2026-11-22T17:35:06 Domain shift on 8 Floor500 test images
+2026-11-22T17:35:07 Domain shift door+window AP50 CAD=0.011277180608610363 Floor500=0.013238870753318869 drop=0.001961690144708506
+2026-11-22T17:35:17 Scanning 16 test images for class mistakes
+2026-11-22T17:35:18 Class mistakes: 0; pool used: 0
+2026-11-22T17:39:14 Reusing finished run final_architecture
+2026-11-22T17:40:04 Reusing finished run final_architecture
+2026-11-22T17:40:22 Reusing finished run floor_yolov8n_scratch
+2026-11-22T17:40:22 Reusing finished run floor_yolov8n_coco
+2026-11-22T17:40:22 Reusing finished run floor_yolo11n_coco
+2026-11-22T17:40:28 Domain shift on 8 Floor500 test images
+2026-11-22T17:40:29 Domain shift door+window AP50 CAD=0.011277180608610363 Floor500=0.013238870753318869 drop=0.001961690144708506

@@ -1,0 +1,74 @@
+{
+  "run_name": "ft_two_stage",
+  "status": "success",
+  "model_source": "yolov8n.pt",
+  "pretrained": true,
+  "data_yaml": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\configs\\architecture_subset.yaml",
+  "epochs_requested": 2,
+  "epochs_ran": 2,
+  "batch_requested": 8,
+  "batch": 8,
+  "batches_tried": [
+    8
+  ],
+  "imgsz": 640,
+  "freeze": "two_stage",
+  "lr0": 0.01,
+  "patience": 1,
+  "minutes": 0.46,
+  "best_pt": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\runs\\ft_two_stage_stage2\\weights\\best.pt",
+  "notes": [
+    "Validation uses the same batch as training. Ultralytics would otherwise double it, which exceeded 4 GB.",
+    "Validation uses the same batch as training. Ultralytics would otherwise double it, which exceeded 4 GB."
+  ],
+  "split": "val",
+  "map50": 0.0329926432238666,
+  "map50_95": 0.009480192080796604,
+  "precision": 0.005238834899531846,
+  "recall": 0.265625,
+  "macro_map50_95": 0.009480192080796604,
+  "per_class": [
+    {
+      "id": 1,
+      "name": "window",
+      "precision": 0.005376344086021506,
+      "recall": 0.0625,
+      "ap50": 0.0028958882235528946,
+      "ap50_95": 0.0014479441117764473
+    },
+    {
+      "id": 2,
+      "name": "stair",
+      "precision": 0.005917159763313609,
+      "recall": 0.5,
+      "ap50": 0.011610916555971502,
+      "ap50_95": 0.0038955295254196358
+    },
+    {
+      "id": 7,
+      "name": "sink",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ap50": 0.0,
+      "ap50_95": 0.0
+    },
+    {
+      "id": 10,
+      "name": "elevator",
+      "precision": 0.00966183574879227,
+      "recall": 0.5,
+      "ap50": 0.11746376811594202,
+      "ap50_95": 0.032577294685990334
+    }
+  ],
+  "params": 3007988,
+  "speed": {
+    "preprocess": 0.4306999999243999,
+    "inference": 8.172487499905401,
+    "loss": 0.0005500005499925464,
+    "postprocess": 3.2278124999720603
+  },
+  "inference_ms": 16.74539375017048,
+  "stage1": "ft_two_stage_stage1",
+  "stage2": "ft_two_stage_stage2"
+}

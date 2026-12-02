@@ -1,0 +1,14 @@
+[NbConvertApp] Converting notebook C:\Users\user\Desktop\ІФТКН\6 курс\MasterDegreeWork\ModelLearning\notebooks\04_train_final_models.ipynb to notebook
+C:\Users\user\AppData\Local\Programs\Python\Python312\Lib\site-packages\zmq\_future.py:724: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+C:\Users\user\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\nn\modules\module.py:1160: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\c10/cuda/CUDAAllocatorConfig.h:28.)
+  return t.to(
+C:\Users\user\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\nn\modules\module.py:1160: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\c10/cuda/CUDAAllocatorConfig.h:28.)
+  return t.to(
+C:\Users\user\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\nn\modules\module.py:1160: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\c10/cuda/CUDAAllocatorConfig.h:28.)
+  return t.to(
+[NbConvertApp] Writing 49566 bytes to C:\Users\user\Desktop\ІФТКН\6 курс\MasterDegreeWork\ModelLearning\notebooks\04_train_final_models.ipynb
+[NbConvertApp] Converting notebook C:\Users\user\Desktop\ІФТКН\6 курс\MasterDegreeWork\ModelLearning\notebooks\05_personalized_corrections.ipynb to notebook
+C:\Users\user\AppData\Local\Programs\Python\Python312\Lib\site-packages\zmq\_future.py:724: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[NbConvertApp] Writing 40217 bytes to C:\Users\user\Desktop\ІФТКН\6 курс\MasterDegreeWork\ModelLearning\notebooks\05_personalized_corrections.ipynb

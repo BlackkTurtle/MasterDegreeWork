@@ -1,0 +1,71 @@
+{
+  "run_name": "bal_oversample_cap_stage2",
+  "status": "success",
+  "model_source": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\runs\\bal_oversample_cap_stage1\\weights\\best.pt",
+  "pretrained": true,
+  "data_yaml": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\configs\\architecture_subset_oversample_cap.yaml",
+  "epochs_requested": 1,
+  "epochs_ran": 1,
+  "batch_requested": 8,
+  "batch": 8,
+  "batches_tried": [
+    8
+  ],
+  "imgsz": 640,
+  "freeze": 0,
+  "lr0": 0.01,
+  "patience": 1,
+  "minutes": 0.23,
+  "best_pt": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\runs\\bal_oversample_cap_stage2\\weights\\best.pt",
+  "notes": [
+    "Validation uses the same batch as training. Ultralytics would otherwise double it, which exceeded 4 GB."
+  ],
+  "split": "val",
+  "map50": 0.02509219069000538,
+  "map50_95": 0.007090047865558116,
+  "precision": 0.005752945508100147,
+  "recall": 0.25,
+  "macro_map50_95": 0.007090047865558117,
+  "per_class": [
+    {
+      "id": 1,
+      "name": "window",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ap50": 0.0,
+      "ap50_95": 0.0
+    },
+    {
+      "id": 2,
+      "name": "stair",
+      "precision": 0.005154639175257732,
+      "recall": 0.5,
+      "ap50": 0.012826060896667468,
+      "ap50_95": 0.003829135561611344
+    },
+    {
+      "id": 7,
+      "name": "sink",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ap50": 0.0,
+      "ap50_95": 0.0
+    },
+    {
+      "id": 10,
+      "name": "elevator",
+      "precision": 0.017857142857142856,
+      "recall": 0.5,
+      "ap50": 0.08754270186335406,
+      "ap50_95": 0.024531055900621122
+    }
+  ],
+  "params": 3007988,
+  "speed": {
+    "preprocess": 0.3805625001405133,
+    "inference": 8.133525001539965,
+    "loss": 0.0009374998626299202,
+    "postprocess": 2.4823187486617826
+  },
+  "inference_ms": 16.47618125025474
+}

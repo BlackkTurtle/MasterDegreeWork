@@ -1,0 +1,17 @@
+{
+  "train_images": 32,
+  "val_images": 16,
+  "test_images": 16,
+  "floor_train_images": 24,
+  "floor_val_images": 8,
+  "floor_test_images": 8,
+  "balance": {
+    "oversample": {
+      "images_out": 46
+    },
+    "oversample_cap": {
+      "images_out": 46
+    }
+  },
+  "note": "Training uses 32 Architecture tiles, 16 validation tiles, and 16 test tiles, plus 24 Floor500 training images. The full plan split remains in prepared/architecture/splits."
+}

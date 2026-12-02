@@ -1,0 +1,63 @@
+{
+  "run_name": "floor_yolo11n_coco",
+  "status": "success",
+  "model_source": "yolo11n.pt",
+  "pretrained": true,
+  "data_yaml": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\configs\\floor500.yaml",
+  "epochs_requested": 1,
+  "epochs_ran": 1,
+  "batch_requested": 8,
+  "batch": 8,
+  "batches_tried": [
+    8
+  ],
+  "imgsz": 640,
+  "freeze": 0,
+  "lr0": 0.01,
+  "patience": 1,
+  "minutes": 0.22,
+  "best_pt": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\runs\\floor_yolo11n_coco\\weights\\best.pt",
+  "notes": [
+    "Validation uses the same batch as training. Ultralytics would otherwise double it, which exceeded 4 GB."
+  ],
+  "split": "val",
+  "map50": 0.018036832243270493,
+  "map50_95": 0.00788553931512003,
+  "precision": 0.011628106807587376,
+  "recall": 0.2068452380952381,
+  "macro_map50_95": 0.007885539315120031,
+  "per_class": [
+    {
+      "id": 0,
+      "name": "door",
+      "precision": 0.024714828897338403,
+      "recall": 0.40625,
+      "ap50": 0.02586951499967722,
+      "ap50_95": 0.01220921489828216
+    },
+    {
+      "id": 1,
+      "name": "window",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ap50": 0.0,
+      "ap50_95": 0.0
+    },
+    {
+      "id": 2,
+      "name": "zone",
+      "precision": 0.010169491525423728,
+      "recall": 0.21428571428571427,
+      "ap50": 0.028240981730134267,
+      "ap50_95": 0.011447403047077934
+    }
+  ],
+  "params": 2582737,
+  "speed": {
+    "preprocess": 0.5215875025896821,
+    "inference": 10.717837500124006,
+    "loss": 0.0005000001692678779,
+    "postprocess": 4.70225000026403
+  },
+  "inference_ms": 29.986975001520477
+}

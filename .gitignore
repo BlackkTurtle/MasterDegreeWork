@@ -1,0 +1,15 @@
+# Datasets and generated training files
+ModelLearning/data/
+ModelLearning/prepared/
+ModelLearning/runs/
+ModelLearning/mlruns/
+ModelLearning/models/
+
+# COCO and RT-DETR weights downloaded at the start of training
+ModelLearning/*.pt
+
+# Python and notebook clutter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.cache

@@ -1,0 +1,148 @@
+{
+  "image": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\Project\\examples\\images\\sketch.png",
+  "objects": [
+    {
+      "id": 1,
+      "class_name": "table",
+      "x1": 209.99988,
+      "y1": 249.99995999999996,
+      "x2": 459.99940000000004,
+      "y2": 380.00004,
+      "confidence": 1.0,
+      "source": "dataset",
+      "corrected": false
+    },
+    {
+      "id": 2,
+      "class_name": "chair",
+      "x1": 244.99927,
+      "y1": 399.99959999999993,
+      "x2": 302.99980999999997,
+      "y2": 449.9997599999999,
+      "confidence": 1.0,
+      "source": "dataset",
+      "corrected": false
+    },
+    {
+      "id": 3,
+      "class_name": "chair",
+      "x1": 364.99936999999994,
+      "y1": 399.99959999999993,
+      "x2": 422.99990999999994,
+      "y2": 449.9997599999999,
+      "confidence": 1.0,
+      "source": "dataset",
+      "corrected": false
+    },
+    {
+      "id": 4,
+      "class_name": "sofa",
+      "x1": 189.99946999999997,
+      "y1": 620.00022,
+      "x2": 479.99980999999997,
+      "y2": 706.00026,
+      "confidence": 1.0,
+      "source": "dataset",
+      "corrected": false
+    },
+    {
+      "id": 5,
+      "class_name": "bed",
+      "x1": 819.9997,
+      "y1": 99.9999,
+      "x2": 989.99994,
+      "y2": 370.00026,
+      "confidence": 1.0,
+      "source": "dataset",
+      "corrected": false
+    },
+    {
+      "id": 6,
+      "class_name": "toilet",
+      "x1": 789.9999699999998,
+      "y1": 530.0001,
+      "x2": 853.99963,
+      "y2": 620.00022,
+      "confidence": 1.0,
+      "source": "dataset",
+      "corrected": false
+    },
+    {
+      "id": 7,
+      "class_name": "sink",
+      "x1": 939.9997999999999,
+      "y1": 539.99946,
+      "x2": 1049.9994,
+      "y2": 595.99974,
+      "confidence": 1.0,
+      "source": "dataset",
+      "corrected": false
+    },
+    {
+      "id": 8,
+      "class_name": "bath",
+      "x1": 810.00038,
+      "y1": 689.99994,
+      "x2": 1050.00058,
+      "y2": 746.00022,
+      "confidence": 1.0,
+      "source": "dataset",
+      "corrected": false
+    },
+    {
+      "id": 9,
+      "class_name": "single door",
+      "x1": 705.9999,
+      "y1": 149.99964,
+      "x2": 732.0000200000001,
+      "y2": 245.99988000000002,
+      "confidence": 1.0,
+      "source": "dataset",
+      "corrected": false
+    },
+    {
+      "id": 10,
+      "class_name": "single door",
+      "x1": 705.9999,
+      "y1": 559.99986,
+      "x2": 732.0000200000001,
+      "y2": 649.99998,
+      "confidence": 1.0,
+      "source": "dataset",
+      "corrected": false
+    },
+    {
+      "id": 11,
+      "class_name": "single door",
+      "x1": 450.00008,
+      "y1": 778.00044,
+      "x2": 550.00036,
+      "y2": 800.0000399999999,
+      "confidence": 1.0,
+      "source": "dataset",
+      "corrected": false
+    },
+    {
+      "id": 12,
+      "class_name": "window",
+      "x1": 200.00056,
+      "y1": 42.0,
+      "x2": 380.00012000000004,
+      "y2": 58.00032,
+      "confidence": 1.0,
+      "source": "dataset",
+      "corrected": false
+    },
+    {
+      "id": 13,
+      "class_name": "window",
+      "x1": 1112.00073,
+      "y1": 160.00026,
+      "x2": 1128.00035,
+      "y2": 300.00054,
+      "confidence": 1.0,
+      "source": "dataset",
+      "corrected": false
+    }
+  ]
+}

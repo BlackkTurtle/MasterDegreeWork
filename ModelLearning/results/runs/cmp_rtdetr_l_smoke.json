@@ -1,0 +1,71 @@
+{
+  "run_name": "cmp_rtdetr_l_smoke",
+  "status": "success",
+  "model_source": "rtdetr-l.pt",
+  "pretrained": true,
+  "data_yaml": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\configs\\architecture_subset.yaml",
+  "epochs_requested": 1,
+  "epochs_ran": 1,
+  "batch_requested": 1,
+  "batch": 1,
+  "batches_tried": [
+    1
+  ],
+  "imgsz": 320,
+  "freeze": 0,
+  "lr0": 0.01,
+  "patience": 1,
+  "minutes": 0.45,
+  "best_pt": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\runs\\cmp_rtdetr_l_smoke\\weights\\best.pt",
+  "notes": [
+    "Validation uses the same batch as training. Ultralytics would otherwise double it, which exceeded 4 GB."
+  ],
+  "split": "val",
+  "map50": 0.1406214285714286,
+  "map50_95": 0.07538892857142858,
+  "precision": 0.25,
+  "recall": 0.03125,
+  "macro_map50_95": 0.07538892857142858,
+  "per_class": [
+    {
+      "id": 1,
+      "name": "window",
+      "precision": 1.0,
+      "recall": 0.125,
+      "ap50": 0.5624857142857144,
+      "ap50_95": 0.3015557142857143
+    },
+    {
+      "id": 2,
+      "name": "stair",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ap50": 0.0,
+      "ap50_95": 0.0
+    },
+    {
+      "id": 7,
+      "name": "sink",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ap50": 0.0,
+      "ap50_95": 0.0
+    },
+    {
+      "id": 10,
+      "name": "elevator",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ap50": 0.0,
+      "ap50_95": 0.0
+    }
+  ],
+  "params": 32008400,
+  "speed": {
+    "preprocess": 0.5420750021585263,
+    "inference": 40.484631246727076,
+    "loss": 0.0051687529776245356,
+    "postprocess": 0.7968249992700294
+  },
+  "inference_ms": 42.24586249983986
+}

@@ -1,0 +1,19 @@
+{
+  "n_test_images": 8,
+  "architecture_model": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\runs\\final_architecture_stage2\\weights\\best.pt",
+  "floor500_model": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\runs\\floor_yolov8n_coco\\weights\\best.pt",
+  "floor500_run": "floor_yolov8n_coco",
+  "cad_on_floor500": {
+    "door": 0.022554361217220726,
+    "window": 0.0,
+    "door_window_map50": 0.011277180608610363
+  },
+  "floor500_on_floor500": {
+    "door": 0.0261068216253321,
+    "window": 0.000370919881305638,
+    "zone": 0.07662451341856098,
+    "door_window_map50": 0.013238870753318869
+  },
+  "note": "Both scores use the same all-point AP at IoU 0.5 on the Floor500 test images. The CAD model contributes only single-door and window boxes. Zone has no CAD class.",
+  "drop": 0.001961690144708506
+}

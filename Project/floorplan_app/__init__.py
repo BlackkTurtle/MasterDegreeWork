@@ -1,0 +1,1 @@
+"""Desktop floor-plan studio."""
