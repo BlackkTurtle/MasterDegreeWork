@@ -89,3 +89,15 @@
 2026-11-22T17:40:22 Reusing finished run floor_yolo11n_coco
 2026-11-22T17:40:28 Domain shift on 8 Floor500 test images
 2026-11-22T17:40:29 Domain shift door+window AP50 CAD=0.011277180608610363 Floor500=0.013238870753318869 drop=0.001961690144708506
+2026-12-04T01:00:24 Full-data training started: architecture 15 frozen + up to 50 unfrozen, floor500 up to 100
+2026-12-04T01:00:24 Training full_architecture_stage1 model=yolov8n.pt epochs=15 batch=8 freeze=10 lr0=0.01
+2026-12-04T02:31:59 Finished full_architecture_stage1: mAP50=0.2336 mAP50-95=0.1317 macro=0.1317 in 91.12 min
+2026-12-04T02:31:59 Training full_architecture_stage2 model=C:\Users\user\Desktop\ІФТКН\6 курс\MasterDegreeWork\ModelLearning\runs\full_architecture_stage1\weights\best.pt epochs=50 batch=8 freeze=0 lr0=0.01
+2026-12-04T07:25:03 Continuing full-data training: finish architecture stage 2, then floor500 up to 100
+2026-12-04T07:25:03 Resuming full_architecture_stage2 from epoch 49 of 50
+2026-12-04T07:32:37 Copied C:\Users\user\Desktop\ІФТКН\6 курс\MasterDegreeWork\ModelLearning\runs\full_architecture_stage2\weights\best.pt to C:\Users\user\Desktop\ІФТКН\6 курс\MasterDegreeWork\Project\assets\weights\architecture_best.pt
+2026-12-04T07:32:37 Training full_floor500 model=yolov8n.pt epochs=100 batch=8 freeze=0 lr0=0.01
+2026-12-04T08:04:57 Finished full_floor500: mAP50=0.7647 mAP50-95=0.4875 macro=0.4875 in 32.29 min
+2026-12-04T08:04:57 Kept the previous app weights at C:\Users\user\Desktop\ІФТКН\6 курс\MasterDegreeWork\Project\assets\weights\floor500_best_short.pt
+2026-12-04T08:04:57 Copied C:\Users\user\Desktop\ІФТКН\6 курс\MasterDegreeWork\ModelLearning\runs\full_floor500\weights\best.pt to C:\Users\user\Desktop\ІФТКН\6 курс\MasterDegreeWork\Project\assets\weights\floor500_best.pt
+2026-12-04T08:04:57 Full-data training finished

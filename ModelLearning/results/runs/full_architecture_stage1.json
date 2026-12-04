@@ -1,0 +1,135 @@
+{
+  "run_name": "full_architecture_stage1",
+  "status": "success",
+  "model_source": "yolov8n.pt",
+  "pretrained": true,
+  "data_yaml": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\configs\\architecture_full_split.yaml",
+  "epochs_requested": 15,
+  "epochs_ran": 15,
+  "batch_requested": 8,
+  "batch": 8,
+  "batches_tried": [
+    8
+  ],
+  "imgsz": 640,
+  "freeze": 10,
+  "lr0": 0.01,
+  "patience": 15,
+  "minutes": 91.12,
+  "best_pt": "C:\\Users\\user\\Desktop\\\u0406\u0424\u0422\u041a\u041d\\6 \u043a\u0443\u0440\u0441\\MasterDegreeWork\\ModelLearning\\runs\\full_architecture_stage1\\weights\\best.pt",
+  "notes": [
+    "Validation uses the same batch as training. Ultralytics would otherwise double it, which exceeded 4 GB."
+  ],
+  "split": "val",
+  "map50": 0.23362947807842108,
+  "map50_95": 0.13169152999632167,
+  "precision": 0.472181484033439,
+  "recall": 0.20461560407985438,
+  "macro_map50_95": 0.13169152999632164,
+  "per_class": [
+    {
+      "id": 0,
+      "name": "single door",
+      "precision": 0.4295751232733058,
+      "recall": 0.09803921568627451,
+      "ap50": 0.16675782257137894,
+      "ap50_95": 0.10959676812394334
+    },
+    {
+      "id": 1,
+      "name": "window",
+      "precision": 0.41915257741966333,
+      "recall": 0.2664359861591695,
+      "ap50": 0.27261129963468816,
+      "ap50_95": 0.13328345004108147
+    },
+    {
+      "id": 2,
+      "name": "stair",
+      "precision": 0.35044641279613775,
+      "recall": 0.40310077519379844,
+      "ap50": 0.2965344355890026,
+      "ap50_95": 0.19231871442850332
+    },
+    {
+      "id": 3,
+      "name": "refrigerator",
+      "precision": 1.0,
+      "recall": 0.0,
+      "ap50": 0.3428835355975948,
+      "ap50_95": 0.10938778795200572
+    },
+    {
+      "id": 4,
+      "name": "chair",
+      "precision": 0.3447291663203022,
+      "recall": 0.05555555555555555,
+      "ap50": 0.07932290184761492,
+      "ap50_95": 0.0578289721017783
+    },
+    {
+      "id": 5,
+      "name": "table",
+      "precision": 0.5736588890051654,
+      "recall": 0.3851851851851852,
+      "ap50": 0.40447570961893725,
+      "ap50_95": 0.25974654809014563
+    },
+    {
+      "id": 6,
+      "name": "half-height cabinet",
+      "precision": 1.0,
+      "recall": 0.0,
+      "ap50": 0.0,
+      "ap50_95": 0.0
+    },
+    {
+      "id": 7,
+      "name": "sink",
+      "precision": 0.47250781328899816,
+      "recall": 0.259927797833935,
+      "ap50": 0.24588272045769405,
+      "ap50_95": 0.18071370103174575
+    },
+    {
+      "id": 8,
+      "name": "bath",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ap50": 0.0,
+      "ap50_95": 0.0
+    },
+    {
+      "id": 9,
+      "name": "toilet",
+      "precision": 0.3422558930805243,
+      "recall": 0.12799718543078833,
+      "ap50": 0.17062176996382172,
+      "ap50_95": 0.11530406950255134
+    },
+    {
+      "id": 10,
+      "name": "elevator",
+      "precision": 0.35385937043841187,
+      "recall": 0.19247888124687917,
+      "ap50": 0.19288068451746293,
+      "ap50_95": 0.13009755602062806
+    },
+    {
+      "id": 11,
+      "name": "escalator",
+      "precision": 0.37999256277875904,
+      "recall": 0.6666666666666666,
+      "ap50": 0.6315828571428572,
+      "ap50_95": 0.29202079266347686
+    }
+  ],
+  "params": 3007988,
+  "speed": {
+    "preprocess": 0.37274639657968256,
+    "inference": 6.837131016997996,
+    "loss": 0.0008745826157517108,
+    "postprocess": 1.022305019994529
+  },
+  "inference_ms": 16.92903332877904
+}
